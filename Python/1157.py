@@ -18,3 +18,5 @@ if len(candidates) > 1:
     print("?")
 else:
     print(candidates[0])
+
+    
