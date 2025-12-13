@@ -1,3 +1,6 @@
+from typing import List
+
+
 class Solution:
     def maxBalancedSubarray(self, nums: List[int]) -> int:
         # 1 <= nums.length <= 10^5라서 과거의 상태를 기억하는 해시맵으로 풀어야함
